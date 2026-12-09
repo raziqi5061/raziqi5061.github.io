@@ -185,6 +185,23 @@ strong { font-weight: 600; }
 .doclinks a::after { content: "\203A"; color: var(--ink-3); }
 .doclinks a:hover { color: var(--link); }
 
+/* Game page: subtitle, screenshots */
+.title-row .sub { margin: 0 0 .5rem; color: var(--ink-3); font-size: .95rem; }
+.with-aside .lede { margin-bottom: 1.5rem; }
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 0 0 1rem; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 10px; box-shadow: 0 0 0 1px var(--line); background: var(--surface); }
+
+/* Blog (templates; only built once an article exists) */
+.post-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.post-item { margin: 0; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.post-item a { text-decoration: none; }
+.post-item h2 { margin: 0 0 .35rem; font-size: 1.15rem; color: var(--ink); }
+.post-item a:hover h2 { color: var(--link); }
+.post-item p { margin: 0 0 .35rem; color: var(--ink-2); max-width: var(--measure); }
+.post-hero { width: 100%; height: auto; border-radius: var(--radius); margin: 0 0 1.5rem; box-shadow: 0 0 0 1px var(--line); }
+.post .doc h2 { display: block; }
+
 /* Legal documents */
 .doc-head { padding: 2.5rem 0 1.75rem; border-bottom: 1px solid var(--line); margin-bottom: 2rem; }
 .meta { display: flex; flex-wrap: wrap; gap: .35rem 1.75rem; font-size: .88rem; margin: 0; }

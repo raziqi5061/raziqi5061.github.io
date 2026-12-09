@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://raziqi5061.github.io/sitemap.xml
