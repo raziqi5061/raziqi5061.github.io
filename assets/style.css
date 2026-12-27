@@ -57,7 +57,8 @@ a:hover { text-decoration-thickness: 2px; }
 .mast { border-bottom: 1px solid var(--line); background: var(--bg); }
 .mast .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1rem; min-height: 3.75rem; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.75rem; min-width: 0; color: var(--ink); text-decoration: none; font-weight: 650; font-size: 1.02rem; letter-spacing: -.01em; }
-.brand svg { flex: none; }
+.brand img { flex: none; width: auto; height: 2.5rem; }
+.foot-brand .brand img { height: 2rem; }
 .nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: .93rem; align-self: stretch; min-width: 0; }
 .nav a { position: relative; display: flex; align-items: center; justify-content: center; min-height: 2.75rem; min-width: 2.75rem; color: var(--ink-2); text-decoration: none; }
 /* Phones: logo on its own row, nav on a second row below it, links free to wrap */
