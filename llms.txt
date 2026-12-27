@@ -4,12 +4,13 @@
 
 ## Games
 
-- [Dart Ark: Animal Rescue](https://raziqi5061.github.io/dart-ark/): A free offline arrow puzzle game for Android by Raziqi Studio. Tap darts in the right order to clear the board and free the animals before the water rises. 300 levels, a Daily puzzle, Endless and Expert modes, timed or no-timer Relax play. Works without Wi-Fi, no account, free with ads, Android 7.0 or newer. Google Play: https://play.google.com/store/apps/details?id=com.raziqi.dartaway
+- [Dart Ark: Arrow Puzzle Escape](https://raziqi5061.github.io/dart-ark/) (formerly Dart Ark: Animal Rescue, also known as Dart Ark): A free offline arrow puzzle game for Android by Raziqi Studio. Tap darts in the right order to clear the board and free the animals before the water rises. 300 levels, Easy, Medium, Hard and Expert difficulty, a no-timer Relax mode, Hearts, a Daily puzzle, Endless mode, Sketchbook picture boards and a Rescue Zoo. Works without Wi-Fi, no account, free and contains ads, Android 7.0 or newer. Google Play: https://play.google.com/store/apps/details?id=com.raziqi.dartaway
 - Park Out: Car Jam & Junctions: A car parking jam puzzle for Android. In development, not released yet.
 - Tasbih Trails: Zikr Adventure: A calm adventure game where counting tasbih moves your hero along a trail. In development, not released yet.
 
-## Key facts about Dart Ark: Animal Rescue
+## Key facts about Dart Ark: Arrow Puzzle Escape
 
+- Also known as: Dart Ark; formerly Dart Ark: Animal Rescue
 - Developer and publisher: Raziqi Studio
 - Platform: Android 7.0 or newer (plus a web version at https://raziqi5061.github.io/dart-ark/play/)
 - Price: free, contains ads; no banner on the play screen, reward videos only when the player chooses one
