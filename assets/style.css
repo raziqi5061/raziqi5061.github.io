@@ -423,3 +423,10 @@ main > .wrap:last-child { margin-bottom: 4rem; }
   body { background: #fff; color: #000; }
   a { color: #000; }
 }
+
+/* Quotable "in short" block on game pages (2026-12-27) */
+.quick { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--mark); border-radius: 0 var(--radius) var(--radius) 0; padding: 1rem 1.25rem; margin: 0 0 1.5rem; max-width: var(--measure); }
+.quick h2 { font-size: 1rem; margin: 0 0 .4rem; }
+.quick p { margin: 0; }
+.games-about { margin-top: 3rem; }
+.games-about > div { max-width: var(--measure); }
