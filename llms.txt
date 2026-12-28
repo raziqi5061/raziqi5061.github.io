@@ -29,3 +29,4 @@
 - [AI video ads and product video ads](https://raziqi5061.github.io/ai-video-ads/): short AI commercials, product video ads and AI product photography for Shopify, Amazon and DTC brands
 - [Real estate video editing](https://raziqi5061.github.io/real-estate-video-editing/): listing reels, agent talking-head reels, luxury property tours and drone footage edits for agents and brokers
 - [Support](https://raziqi5061.github.io/support.html), [Dart Ark privacy policy](https://raziqi5061.github.io/dart-ark/privacy.html)
+- [About Raziqi Studio](https://raziqi5061.github.io/about/): who we are, founder Raziq Hussain, what we do and how we work.
