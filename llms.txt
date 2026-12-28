@@ -25,4 +25,7 @@
 - [How to solve arrow puzzles](https://raziqi5061.github.io/blog/how-to-solve-arrow-puzzles/): a step-by-step method for tap-away arrow puzzle games
 - [Blog](https://raziqi5061.github.io/blog/): puzzle game tips and devlog notes
 - [Video editing and AI video ads](https://raziqi5061.github.io/video/): the studio's video services
+- [UGC video ads and AI UGC videos](https://raziqi5061.github.io/ugc-video-ads/): AI avatar UGC ads and edited creator UGC for e-commerce, skincare, beauty and app brands, in 9:16 with hooks, captions and hook variations
+- [AI video ads and product video ads](https://raziqi5061.github.io/ai-video-ads/): short AI commercials, product video ads and AI product photography for Shopify, Amazon and DTC brands
+- [Real estate video editing](https://raziqi5061.github.io/real-estate-video-editing/): listing reels, agent talking-head reels, luxury property tours and drone footage edits for agents and brokers
 - [Support](https://raziqi5061.github.io/support.html), [Dart Ark privacy policy](https://raziqi5061.github.io/dart-ark/privacy.html)
