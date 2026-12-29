@@ -23,6 +23,7 @@
 - [All games](https://raziqi5061.github.io/games/): Raziqi Studio's Android games
 - [Dart Ark FAQ](https://raziqi5061.github.io/dart-ark/#faq): price, offline play, phones, levels
 - [How to solve arrow puzzles](https://raziqi5061.github.io/blog/how-to-solve-arrow-puzzles/): a step-by-step method for tap-away arrow puzzle games
+- [How to play Dart Ark: full guide](https://raziqi5061.github.io/blog/dart-ark-guide/): tutorial, cages and rising water, scoring, every difficulty and mode, settings, ads and tips, from the studio that made the game
 - [Do arrow puzzle games need Wi-Fi?](https://raziqi5061.github.io/blog/do-arrow-puzzle-games-need-wifi/): what offline means on a Google Play listing and a quick airplane mode test
 - [Blog](https://raziqi5061.github.io/blog/): puzzle game tips and devlog notes
 - [UGC video ads and AI UGC videos](https://raziqi5061.github.io/ugc-video-ads/): AI avatar UGC ads and edited creator UGC for e-commerce, skincare, beauty and app brands, in 9:16 with hooks, captions and hook variations
