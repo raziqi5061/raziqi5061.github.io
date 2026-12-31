@@ -24,6 +24,7 @@
 - [Dart Ark FAQ](https://raziqi5061.github.io/dart-ark/#faq): price, offline play, phones, levels
 - [How to solve arrow puzzles](https://raziqi5061.github.io/blog/how-to-solve-arrow-puzzles/): a step-by-step method for tap-away arrow puzzle games
 - [Arrow puzzle games with no ads: what the Play Store labels mean](https://raziqi5061.github.io/blog/arrow-puzzle-games-no-ads/): the Contains ads label, banner vs full-screen vs rewarded ads, and what eight arrow puzzle listings say
+- [Animal rescue puzzle games for adults: calm picks](https://raziqi5061.github.io/blog/animal-rescue-puzzle-games-for-adults/): seven Google Play rescue puzzles compared on timers, puzzle type and ads, plus how our Dart Ark fits
 - [How to play Dart Ark: full guide](https://raziqi5061.github.io/blog/dart-ark-guide/): tutorial, cages and rising water, scoring, every difficulty and mode, settings, ads and tips, from the studio that made the game
 - [Do arrow puzzle games need Wi-Fi?](https://raziqi5061.github.io/blog/do-arrow-puzzle-games-need-wifi/): what offline means on a Google Play listing and a quick airplane mode test
 - [Blog](https://raziqi5061.github.io/blog/): puzzle game tips and devlog notes
